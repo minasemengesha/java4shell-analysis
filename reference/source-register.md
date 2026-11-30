@@ -16,9 +16,9 @@ The numbering follows the reference list in the assignment brief and is retained
 | [4] | CISA | Critical Java Vulnerability Requires Immediate Patching | Government security alert | Security warning, urgency, and recommended remediation. |
 | [5] | Canadian Centre for Cyber Security | AL26-029: Critical Vulnerability Impacting Oracle Java | Government security advisory | Vulnerability impact, severity assessment, and mitigation guidance. |
 | [6] | watchTowr | Java4Shell CVE-2026-114938 FAQ | Security research / technical analysis | Technical explanations and answers to common questions about the vulnerability. |
-| [7] | VulnCheck | Java4Shell Analysis | Vulnerability research | Technical analysis, exploit conditions, and mitigation considerations. |
-| [8] | SecurityWeek | Java4Shell Exploitation Attempts Begin as Vendors Rush Out Advisories | Cybersecurity news | Reporting on exploitation attempts and vendor responses. |
-| [9] | OX Security | Java4Shell CVE-2026-114938 Risk Analysis | Security research / vendor analysis | Exposure estimates, attack conditions, and risk assessment. |
+| [7] | VulnCheck | Java4Shell CVE-2026-114938 | Vulnerability research | Technical analysis, exploit conditions, and mitigation considerations. |
+| [8] | E. Kovacs | Java4Shell Exploitation Attempts Begin as Vendors Rush Out Advisories | Cybersecurity news | Reporting on exploitation attempts and vendor responses. |
+| [9] | Easy to crash, hard to exploit | Java4Shell CVE-2026-114938 Risk Analysis | Security research / vendor analysis | Exposure estimates, attack conditions, and risk assessment. |
 | [10] | GreyNoise | Java4Shell Live Dashboard | Threat intelligence / live telemetry | Observed scanning and suspicious activity associated with Java4Shell. |
 | [11] | Palo Alto Networks | Java4Shell Risks and Mitigations | Security vendor analysis | Risk explanation and practical mitigation recommendations. |
 | [12] | Cycode | Java4Shell CVE-2026-114938 | Security research / vendor analysis | Vulnerability explanation and security implications. |
